@@ -1,0 +1,9 @@
+Image: meka.jpg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 0.891
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.002
+  Measles: 0.107
+  Healthy_Or_Unrelated: 0.891

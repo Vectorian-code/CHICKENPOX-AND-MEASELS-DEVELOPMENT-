@@ -1,0 +1,9 @@
+Image: meal 8.jpg
+Predicted Class: Measles
+Confidence: 0.983
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.012
+  Measles: 0.983
+  Healthy_Or_Unrelated: 0.005

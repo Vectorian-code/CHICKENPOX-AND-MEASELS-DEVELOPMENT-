@@ -1,0 +1,9 @@
+Image: measles-video-capture-face.jpg
+Predicted Class: Chickenpox
+Confidence: 0.633
+Confidence Status: LOW
+
+Class Probabilities:
+  Chickenpox: 0.633
+  Measles: 0.297
+  Healthy_Or_Unrelated: 0.071

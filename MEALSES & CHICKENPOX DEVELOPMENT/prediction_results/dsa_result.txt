@@ -1,0 +1,9 @@
+Image: dsa.jpg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 0.995
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.002
+  Measles: 0.004
+  Healthy_Or_Unrelated: 0.995

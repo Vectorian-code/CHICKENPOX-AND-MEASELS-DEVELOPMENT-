@@ -1,0 +1,9 @@
+Image: mea (6).jpg
+Predicted Class: Measles
+Confidence: 0.976
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.006
+  Measles: 0.976
+  Healthy_Or_Unrelated: 0.018

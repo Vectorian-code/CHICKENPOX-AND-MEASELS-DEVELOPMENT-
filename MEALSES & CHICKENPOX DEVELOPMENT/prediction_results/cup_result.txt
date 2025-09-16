@@ -1,0 +1,9 @@
+Image: cup.jpg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 0.683
+Confidence Status: LOW
+
+Class Probabilities:
+  Chickenpox: 0.241
+  Measles: 0.076
+  Healthy_Or_Unrelated: 0.683

@@ -1,0 +1,9 @@
+Image: chiccc 5.jpeg
+Predicted Class: Chickenpox
+Confidence: 1.000
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 1.000
+  Measles: 0.000
+  Healthy_Or_Unrelated: 0.000

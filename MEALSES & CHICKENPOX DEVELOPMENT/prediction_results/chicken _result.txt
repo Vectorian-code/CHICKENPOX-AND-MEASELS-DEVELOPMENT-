@@ -1,0 +1,9 @@
+Image: chicken .jpg
+Predicted Class: Chickenpox
+Confidence: 0.897
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.897
+  Measles: 0.002
+  Healthy_Or_Unrelated: 0.102

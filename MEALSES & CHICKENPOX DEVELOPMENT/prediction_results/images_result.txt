@@ -1,0 +1,9 @@
+Image: images.jpeg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 0.948
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.029
+  Measles: 0.023
+  Healthy_Or_Unrelated: 0.948

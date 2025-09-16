@@ -1,0 +1,19 @@
+{
+    "class_names": [
+        "Chickenpox",
+        "Measles",
+        "Healthy_Or_Unrelated"
+    ],
+    "class_indices": {
+        "Chickenpox": 0,
+        "Measles": 1,
+        "Healthy_Or_Unrelated": 2
+    },
+    "confidence_threshold": 0.75,
+    "ood_threshold": 0.85,
+    "preprocessing": "efficientnet preprocess_input",
+    "input_size": [
+        224,
+        224
+    ]
+}

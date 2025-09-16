@@ -1,0 +1,9 @@
+Image: imagesgoat.jpg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 0.990
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.007
+  Measles: 0.003
+  Healthy_Or_Unrelated: 0.990

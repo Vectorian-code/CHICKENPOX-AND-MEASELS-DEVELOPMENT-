@@ -1,0 +1,9 @@
+Image: normmm 1  (2).jpg
+Predicted Class: Healthy_Or_Unrelated
+Confidence: 1.000
+Confidence Status: VERY_HIGH
+
+Class Probabilities:
+  Chickenpox: 0.000
+  Measles: 0.000
+  Healthy_Or_Unrelated: 1.000
